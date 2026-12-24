@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b26">
+  <meta name="description" content="عالم المحركات لطلب محركات وقطع غيار السيارات الأوروبية المستعملة.">
+  <title>عالم المحركات | قطع غيار السيارات</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">قطع أوروبية مستعملة بعناية <span>•</span> افحص القطعة قبل الاستلام</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="عالم المحركات - الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true">⚙</span>
+      <span>عالم <span class="brand-accent">المحركات</span><small>قطع سيارتك.. نبحث عنها</small></span>
+    </a>
+    <nav class="main-nav" aria-label="القائمة الرئيسية">
+      <a href="#home">الرئيسية</a>
+      <a href="#products">الأقسام</a>
+      <a href="#how-it-works">طريقة الطلب</a>
+    </nav>
+    <div class="header-actions">
+      <button class="owner-button" id="owner-open" type="button"><span aria-hidden="true">🔒</span> دخول المالك</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> أهلاً بك في عالم المحركات</span>
+        <h1>تبحث عن قطعة؟<br>نساعدك <em>تلقاها.</em></h1>
+        <p>أرسل بيانات سيارتك والقطعة التي تحتاجها، وسنراجع طلبك ونتواصل معك للتأكد من التوافق والتوفر.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#products">اطلب قطعة <span aria-hidden="true">←</span></a>
+          <a class="button button-quiet" href="#how-it-works">طريقة الطلب</a>
+        </div>
+        <div class="hero-proof">
+          <span class="proof-icon">✓</span>
+          <span><strong>طلب مباشر من الموقع</strong><small>بياناتك تصل إلى صندوق المالك الخاص</small></span>
+        </div>
+      </div>
+      <div class="hero-visual" role="img" aria-label="سيارة أوروبية في ورشة فحص">
+        <div class="hero-stamp"><strong>EU</strong><span>قطع أوروبية</span></div>
+        <div class="hero-caption"><span>ما لقيت القطعة؟</span><b>أرسل طلبك وسنبحث عنها</b></div>
+      </div>
+      <div class="hero-orbit" aria-hidden="true"></div>
+    </section>
+
+    <section class="trust-strip" aria-label="مميزات المتجر">
+      <div><span class="trust-icon">🔧</span><span><b>محركات وقطع</b><small>لأنواع سيارات أوروبية</small></span></div>
+      <div><span class="trust-icon">🚘</span><span><b>توافق أدق</b><small>أرسل موديل سيارتك</small></span></div>
+      <div><span class="trust-icon">🔒</span><span><b>طلبك خاص</b><small>لا يراه إلا صاحب الموقع</small></span></div>
+      <div><span class="trust-icon">💬</span><span><b>تواصل مباشر</b><small>نراجع الطلب ونتابع معك</small></span></div>
+    </section>
+
+    <section class="catalog section-wrap" id="products">
+      <div class="section-heading">
+        <div><span class="eyebrow">اطلب ما تحتاجه</span><h2>أي قطعة تبحث عنها؟</h2><p>اختر القسم لبدء طلبك، أو اكتب اسم القطعة التي تبحث عنها.</p></div>
+      </div>
+      <div class="products-grid" id="products-grid" aria-live="polite"></div>
+      <div class="catalog-cta"><p>قطعتك غير موجودة بالقائمة؟ أرسل طلبًا باسمها وسنبحث عنها لك.</p><button class="button button-primary request-part" type="button" data-part="">أطلب قطعة أخرى <span>←</span></button></div>
+    </section>
+
+    <section class="how-section section-wrap" id="how-it-works">
+      <div class="how-heading"><span class="eyebrow">على ثلاث خطوات</span><h2>طلبك أسهل مما تتوقع</h2><p>خلّينا نتأكد أن القطعة تناسب سيارتك قبل تأكيد الطلب.</p></div>
+      <div class="steps">
+        <article><span>01</span><div class="step-icon">🔎</div><h3>حدد القطعة</h3><p>اختر قسمًا أو اكتب اسم القطعة المطلوبة.</p></article>
+        <article><span>02</span><div class="step-icon">🚗</div><h3>أدخل بياناتك</h3><p>اسمك وهاتفك وموديل السيارة لمساعدتنا في التوافق.</p></article>
+        <article><span>03</span><div class="step-icon">🔒</div><h3>تابع طلبك</h3><p>يصل الطلب إلى صندوق المالك الخاص داخل الموقع.</p></article>
+      </div>
+      <div class="notice"><span>ⓘ</span><p>إرسال الطلب لا يعني إتمام الشراء. سنراجع التوافق والتوفر ونتواصل معك.</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home"><span class="brand-mark">⚙</span><span>عالم <span class="brand-accent">المحركات</span><small>قطع سيارتك.. نبحث عنها</small></span></a>
+    <p>أرسل بياناتك والقطعة المطلوبة، وسنتابع طلبك.</p>
+    <a href="#products">أرسل طلبك ↑</a>
+  </footer>
+
+  <dialog class="dialog request-dialog" id="request-dialog">
+    <div class="dialog-heading"><div><span class="eyebrow">طلب قطعة</span><h2>أرسل بياناتك</h2></div><button class="close-button" type="button" data-close aria-label="إغلاق">×</button></div>
+    <form id="request-form" class="dialog-form">
+      <label>الاسم الكامل<input name="customer_name" autocomplete="name" required maxlength="100" placeholder="اكتب اسمك"></label>
+      <label>رقم الهاتف<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="30" dir="ltr" placeholder="+218 ..."></label>
+      <div class="form-row">
+        <label>نوع السيارة وموديلها<input name="vehicle" required maxlength="100" placeholder="مثال: BMW 320i"></label>
+        <label>سنة الصنع<input name="vehicle_year" type="number" min="1950" max="2100" required placeholder="مثال: 2015"></label>
+      </div>
+      <label>القطعة المطلوبة<input id="requested-part" name="requested_part" required maxlength="120" placeholder="مثال: محرك أو كمبيوتر سيارة"></label>
+      <label>المدينة<input name="city" required maxlength="80" placeholder="مدينة التواصل أو التوصيل"></label>
+      <label>رقم الشاصي (اختياري)<input name="chassis_number" maxlength="30" placeholder="يساعدنا في التحقق من التوافق"></label>
+      <label>تفاصيل إضافية (اختياري)<textarea name="notes" rows="3" maxlength="500" placeholder="اكتب أي معلومات تساعدنا في تحديد القطعة"></textarea></label>
+      <label class="honeypot" aria-hidden="true">اترك هذا الحقل فارغًا<input name="website" tabindex="-1" autocomplete="off"></label>
+      <button class="button button-primary button-wide" type="submit">إرسال الطلب <span>←</span></button>
+      <p class="dialog-hint">تُرسل بيانات الطلب إلى قاعدة بيانات الموقع، ولا يطّلع عليها إلا المالك المسجّل.</p>
+      <p class="form-status" id="request-status" role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
+
+  <dialog class="dialog owner-dialog" id="owner-dialog">
+    <div class="dialog-heading"><div><span class="eyebrow">دخول آمن</span><h2>صندوق طلبات المالك</h2></div><button class="close-button" type="button" data-close aria-label="إغلاق">×</button></div>
+    <form id="owner-login-form" class="dialog-form">
+      <label>البريد الإلكتروني<input name="email" type="email" autocomplete="username" required placeholder="البريد المسجّل للمالك"></label>
+      <label>كلمة المرور<input name="password" type="password" autocomplete="current-password" required placeholder="كلمة مرور حساب المالك"></label>
+      <button class="button button-primary button-wide" type="submit">دخول إلى الطلبات</button>
+      <p class="form-status" id="login-status" role="status" aria-live="polite"></p>
+    </form>
+    <section class="owner-inbox" id="owner-inbox" hidden>
+      <div class="inbox-toolbar">
+        <span id="owner-email"></span>
+        <div><button class="small-button" id="refresh-requests" type="button">تحديث</button><button class="small-button logout-button" id="owner-logout" type="button">تسجيل الخروج</button></div>
+      </div>
+      <p class="form-status" id="inbox-status" role="status" aria-live="polite"></p>
+      <div class="request-list" id="request-list"></div>
+    </section>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>
